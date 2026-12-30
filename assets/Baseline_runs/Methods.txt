@@ -1,0 +1,9 @@
+YOLOv5 and YOLOv8 | 50-epoch runs
+
+Summary.csv reports validation at the epoch with highest logged mAP50-95. All epochs use one-based numbering here. YOLOv5s results.csv retains its original zero-based numbering. Its training code uses weighted fitness to choose best.pt, so the validation peak and chosen checkpoint can differ. Epochs.csv contains 200 model-epoch rows. The Run/results.csv for each model includes the native training and validation losses. Raw loss definitions differ across YOLO generations.
+
+YOLOv5s comes from the collaborator's AI-Cook export. Its 51 test prediction filenames match the original test manifest. Test/ contains the supplied detections and plots. There is no scalar test summary or train/validation hash manifest in that delivery. YOLOv8n, YOLOv8s and YOLOv8x use 2,896 training and 103 validation images. Their submitted training exports contain validation results. The 51 held-out photographs were reserved from these runs.
+
+The existing Comparison.csv and nine-model workbook report the established held-out benchmark. The four validation series in this directory use different evidence and must be cited as validation. YOLOv5x and YOLOv7 can be added after their completed runs are delivered and checked.
+
+Local archive: Pixel_to_Plate/02_Model_Study/<model>/Training_50/weights contains all supplied checkpoints. File_inventory.csv records every archived input file with its size and SHA-256 digest. For YOLOv5s, Source contains the supplied code, Configuration contains its dataset YAML, and Test contains the test export. For the v8 models, Submission contains the Kaggle notebook and submission evidence, and Run_records contains configurations, logs and provenance.
