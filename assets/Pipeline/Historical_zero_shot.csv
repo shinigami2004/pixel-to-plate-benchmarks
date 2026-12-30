@@ -1,0 +1,5 @@
+model,clarity,meaningfulness,food_combination,average
+Falcon,7,6,5,6.0
+LLaMA,9,8,8,8.33
+Gemma-2B,7,7,6,6.67
+Phi,6,6,5,5.67

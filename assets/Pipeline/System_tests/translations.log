@@ -1,0 +1,4 @@
+marian English to Hindi PASS '\u0928\u092e\u0915 \u091c\u094b\u0921\u093c\u0947\u0902.'
+marian Hindi to English PASS 'Add salt.'
+m2m100 English to Hindi PASS '\u0928\u092e\u0915 \u091c\u094b\u0921\u093c\u0947\u0902\u0964'
+nllb English to Hindi PASS '\u0928\u092e\u0915 \u0921\u093e\u0932\u0947\u0902\u0964'

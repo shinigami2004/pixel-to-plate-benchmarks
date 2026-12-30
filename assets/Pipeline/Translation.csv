@@ -1,0 +1,4 @@
+﻿model,lines,BLEU,chrF,seconds,forward,reverse
+marian,8,13.027326825245122,31.76385721943597,294.9934368133545,Helsinki-NLP/opus-mt-en-hi,Helsinki-NLP/opus-mt-hi-en
+m2m100,8,17.18306700060818,49.08515919498275,200.4062352180481,facebook/m2m100_418M,facebook/m2m100_418M
+nllb,8,48.480882864370585,61.69208470071261,149.310067653656,facebook/nllb-200-distilled-600M,facebook/nllb-200-distilled-600M

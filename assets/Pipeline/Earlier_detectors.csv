@@ -1,0 +1,7 @@
+﻿model,origin,best_F1,mAP50
+YOLOv5s,Historical table,0.95,0.964
+YOLOv5x,Historical table,0.95,0.961
+YOLOv7,Historical table,0.96,0.955
+YOLOv8s,Historical table,0.96,0.968
+YOLOv8x,Historical table,0.97,0.97
+YOLOv8x notebook,Saved notebook,,0.972

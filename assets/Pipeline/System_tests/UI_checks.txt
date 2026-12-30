@@ -1,0 +1,13 @@
+YOLO26n · 50 epochs 1 sugar
+Offline recipe OK
+YOLO11n · 50 epochs 1 sugar
+YOLO12n · 50 epochs 1 chocolate
+YOLO11x · 50 epochs 1 sugar
+YOLO11x · 5 epochs 1 carrot
+YOLO12x · 50 epochs 1 sugar
+YOLO12x · 5 epochs 1 chocolate
+YOLO26x · 50 epochs 1 chocolate
+YOLOv8n · 1 epoch 1 apple
+Saved showcase OK
+Research results OK
+Ingredient list OK
