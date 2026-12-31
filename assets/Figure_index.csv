@@ -1,4 +1,4 @@
-Collection,Figure,Caption,PNG,PDF
+﻿Collection,Figure,Caption,PNG,PDF
 Comparisons,Test mAP50–95,Mean AP over ten overlap thresholds and 28 represented classes. Teal indicates YOLO and purple indicates the alternatives.,Comparison_figures/01_Test_mAP50_95.png,Comparison_figures/01_Test_mAP50_95.pdf
 Comparisons,Test mAP50,AP at 50% overlap. Teal indicates YOLO and purple indicates the alternatives.,Comparison_figures/02_Test_mAP50.png,Comparison_figures/02_Test_mAP50.pdf
 Comparisons,Test mAP75,AP at 75% overlap. Teal indicates YOLO and purple indicates the alternatives.,Comparison_figures/03_Test_mAP75.png,Comparison_figures/03_Test_mAP75.pdf
@@ -177,3 +177,12 @@ Pipeline,Prompts ROUGE-L,Earlier pipeline evidence. These measurements are separ
 Pipeline,Recipe examples,Earlier pipeline evidence. These measurements are separate from the nine-detector comparison.,Pipeline/Figures/Recipe_examples.png,Pipeline/Figures/Recipe_examples.pdf
 Pipeline,Translation BLEU,Earlier pipeline evidence. These measurements are separate from the nine-detector comparison.,Pipeline/Figures/Translation_BLEU.png,Pipeline/Figures/Translation_BLEU.pdf
 Pipeline,Translation chrF,Earlier pipeline evidence. These measurements are separate from the nine-detector comparison.,Pipeline/Figures/Translation_chrF.png,Pipeline/Figures/Translation_chrF.pdf
+Earlier YOLO,Peak and final validation scores,Each pair connects epoch 50 to the highest logged mAP50–95. The axis is expanded to show small differences.,01_YOLO/Baseline_runs/Validation.png,01_YOLO/Baseline_runs/Validation.pdf
+Earlier YOLO,Learning curves,All 50 epochs. Dots on the lower right mark each model’s peak validation mAP50–95.,01_YOLO/Baseline_runs/Trajectories.png,01_YOLO/Baseline_runs/Trajectories.pdf
+Earlier YOLO,"Precision, recall and mAP50",Each row uses the same selected epoch across the three panels. The horizontal scales are expanded.,01_YOLO/Baseline_runs/Operating_points.png,01_YOLO/Baseline_runs/Operating_points.pdf
+Earlier YOLO,All 14 training runs,"Peak and final validation mAP50–95. Trainers, hardware and batch sizes vary. Small gaps do not establish that one architecture is superior.",01_YOLO/Baseline_runs/All_runs.png,01_YOLO/Baseline_runs/All_runs.pdf
+Earlier YOLO,YOLOv5s validation,"Precision, recall and AP across 50 epochs. Dots identify the maximum of each individual metric.",01_YOLO/Baseline_runs/YOLOv5s/Figures/Validation_metrics.png,01_YOLO/Baseline_runs/YOLOv5s/Figures/Validation_metrics.pdf
+Earlier YOLO,YOLOv7 validation,"Precision, recall and AP across 50 epochs. Dots identify the maximum of each individual metric.",01_YOLO/Baseline_runs/YOLOv7/Figures/Validation_metrics.png,01_YOLO/Baseline_runs/YOLOv7/Figures/Validation_metrics.pdf
+Earlier YOLO,YOLOv8n validation,"Precision, recall and AP across 50 epochs. Dots identify the maximum of each individual metric.",01_YOLO/Baseline_runs/YOLOv8n/Figures/Validation_metrics.png,01_YOLO/Baseline_runs/YOLOv8n/Figures/Validation_metrics.pdf
+Earlier YOLO,YOLOv8s validation,"Precision, recall and AP across 50 epochs. Dots identify the maximum of each individual metric.",01_YOLO/Baseline_runs/YOLOv8s/Figures/Validation_metrics.png,01_YOLO/Baseline_runs/YOLOv8s/Figures/Validation_metrics.pdf
+Earlier YOLO,YOLOv8x validation,"Precision, recall and AP across 50 epochs. Dots identify the maximum of each individual metric.",01_YOLO/Baseline_runs/YOLOv8x/Figures/Validation_metrics.png,01_YOLO/Baseline_runs/YOLOv8x/Figures/Validation_metrics.pdf
